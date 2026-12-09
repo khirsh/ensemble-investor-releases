@@ -1,9 +1,9 @@
 {
-  "commit": "eff61a5",
-  "latestBuild": 79,
-  "latestVersion": "0.31.4",
+  "commit": "429481a",
+  "latestBuild": 80,
+  "latestVersion": "0.32",
   "minimumBuild": 0,
-  "notes": "A more visible + button in the sidebar; New Investment (\u2318N) in the File menu",
-  "publishedAt": "2026-11-26T17:12:48-05:00",
+  "notes": "New Taxable Income report: a tax year's K-1 income by character and the estimated tax on it, projected from the prior year's K-1 or your own estimate where the K-1 isn't in yet.",
+  "publishedAt": "2026-12-09T15:47:55-05:00",
   "schemaVersion": 1
 }
