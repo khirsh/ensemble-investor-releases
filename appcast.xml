@@ -3,13 +3,13 @@
   <channel>
     <title>Ensemble Investor</title>
     <item>
-      <title>0.33.1</title>
-      <pubDate>Thu, 10 Dec 2026 15:02:12 -0500</pubDate>
-      <sparkle:version>82</sparkle:version>
-      <sparkle:shortVersionString>0.33.1</sparkle:shortVersionString>
+      <title>0.34</title>
+      <pubDate>Thu, 10 Dec 2026 15:17:10 -0500</pubDate>
+      <sparkle:version>83</sparkle:version>
+      <sparkle:shortVersionString>0.34</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-      <description>Taxable Income report leads with taxable income; manager's estimates labelled; Total row fixed</description>
-      <enclosure url="https://github.com/khirsh/ensemble-investor-releases/releases/download/v0.33.1/EnsembleInvestor-0.33.1.dmg" sparkle:edSignature="RUfrFUJAKyXFZTLnabT9UkoUHYgxIVkZ3R1GZfoHpAQxTZTvvm4QoxZ/kOCZt7nElILBaWL7pNLQSRQE8mTXAQ==" length="6752471" type="application/octet-stream"/>
+      <description>Extract Tax Data for All Investments: fill in missing K-1 tax data in one run, with a summary</description>
+      <enclosure url="https://github.com/khirsh/ensemble-investor-releases/releases/download/v0.34/EnsembleInvestor-0.34.dmg" sparkle:edSignature="80k93GkytO8OfN/J3ltBxALkVoc0OpBadTwnJ9gR1CcdhnJCRkWdLkBWr0ZTaAKH2ePd/GfzdUweX982DQsZAQ==" length="6833796" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>

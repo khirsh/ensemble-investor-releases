@@ -1,9 +1,9 @@
 {
-  "commit": "7e3d21c",
-  "latestBuild": 82,
-  "latestVersion": "0.33.1",
+  "commit": "4f473c0",
+  "latestBuild": 83,
+  "latestVersion": "0.34",
   "minimumBuild": 0,
-  "notes": "Taxable Income report leads with taxable income; manager's estimates labelled; Total row fixed",
-  "publishedAt": "2026-12-10T15:02:12-05:00",
+  "notes": "Extract Tax Data for All Investments: fill in missing K-1 tax data in one run, with a summary",
+  "publishedAt": "2026-12-10T15:17:10-05:00",
   "schemaVersion": 1
 }
