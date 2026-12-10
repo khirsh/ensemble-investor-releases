@@ -3,13 +3,13 @@
   <channel>
     <title>Ensemble Investor</title>
     <item>
-      <title>0.32</title>
-      <pubDate>Wed, 09 Dec 2026 15:47:55 -0500</pubDate>
-      <sparkle:version>80</sparkle:version>
-      <sparkle:shortVersionString>0.32</sparkle:shortVersionString>
+      <title>0.33</title>
+      <pubDate>Thu, 10 Dec 2026 14:32:18 -0500</pubDate>
+      <sparkle:version>81</sparkle:version>
+      <sparkle:shortVersionString>0.33</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-      <description>New Taxable Income report: a tax year's K-1 income by character and the estimated tax on it, projected from the prior year's K-1 or your own estimate where the K-1 isn't in yet.</description>
-      <enclosure url="https://github.com/khirsh/ensemble-investor-releases/releases/download/v0.32/EnsembleInvestor-0.32.dmg" sparkle:edSignature="1gQu0HAuQa4wjNwB/ahrjfryioCgelCcliVWpOQ0D9zDFs1BfUjurCGJBfe0K8w1ACB7EwSRkwxYOb3vQ0AoDQ==" length="6728566" type="application/octet-stream"/>
+      <description>Import a manager's tax estimate letter for the Taxable Income report</description>
+      <enclosure url="https://github.com/khirsh/ensemble-investor-releases/releases/download/v0.33/EnsembleInvestor-0.33.dmg" sparkle:edSignature="857q7y/hliF6PTjKqOpSH/+3J2GJbLJ+bccqC8UGnbN+RcXJkXHerr8f8HrWATHrsAjo9HnPDmaSvKIpOE91BQ==" length="6764242" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>

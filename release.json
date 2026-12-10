@@ -1,9 +1,9 @@
 {
-  "commit": "429481a",
-  "latestBuild": 80,
-  "latestVersion": "0.32",
+  "commit": "6000a09",
+  "latestBuild": 81,
+  "latestVersion": "0.33",
   "minimumBuild": 0,
-  "notes": "New Taxable Income report: a tax year's K-1 income by character and the estimated tax on it, projected from the prior year's K-1 or your own estimate where the K-1 isn't in yet.",
-  "publishedAt": "2026-12-09T15:47:55-05:00",
+  "notes": "Import a manager's tax estimate letter for the Taxable Income report",
+  "publishedAt": "2026-12-10T14:32:18-05:00",
   "schemaVersion": 1
 }
