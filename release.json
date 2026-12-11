@@ -1,9 +1,9 @@
 {
-  "commit": "4f473c0",
-  "latestBuild": 83,
-  "latestVersion": "0.34",
+  "commit": "2030b6e",
+  "latestBuild": 84,
+  "latestVersion": "0.34.1",
   "minimumBuild": 0,
-  "notes": "Extract Tax Data for All Investments: fill in missing K-1 tax data in one run, with a summary",
-  "publishedAt": "2026-12-10T15:17:10-05:00",
+  "notes": "Taxable Income: a simpler headline whose figures no longer wrap in the PDF",
+  "publishedAt": "2026-12-11T11:26:23-05:00",
   "schemaVersion": 1
 }
