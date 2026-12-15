@@ -1,9 +1,9 @@
 {
-  "commit": "2030b6e",
-  "latestBuild": 84,
-  "latestVersion": "0.34.1",
+  "commit": "c99d788",
+  "latestBuild": 85,
+  "latestVersion": "0.35",
   "minimumBuild": 0,
-  "notes": "Taxable Income: a simpler headline whose figures no longer wrap in the PDF",
-  "publishedAt": "2026-12-11T11:26:23-05:00",
+  "notes": "File governing documents (LPA, PPM, consents) under an investment",
+  "publishedAt": "2026-12-14T20:44:29-05:00",
   "schemaVersion": 1
 }

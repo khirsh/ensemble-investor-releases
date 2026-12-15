@@ -3,13 +3,13 @@
   <channel>
     <title>Ensemble Investor</title>
     <item>
-      <title>0.34.1</title>
-      <pubDate>Fri, 11 Dec 2026 11:26:23 -0500</pubDate>
-      <sparkle:version>84</sparkle:version>
-      <sparkle:shortVersionString>0.34.1</sparkle:shortVersionString>
+      <title>0.35</title>
+      <pubDate>Mon, 14 Dec 2026 20:44:29 -0500</pubDate>
+      <sparkle:version>85</sparkle:version>
+      <sparkle:shortVersionString>0.35</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-      <description>Taxable Income: a simpler headline whose figures no longer wrap in the PDF</description>
-      <enclosure url="https://github.com/khirsh/ensemble-investor-releases/releases/download/v0.34.1/EnsembleInvestor-0.34.1.dmg" sparkle:edSignature="zod9JQeFiutMUpWBk0R2LLZGeZdCxXNAcQsdTCwQvehU2T3PNHhU1ypmH2SA8DucTFE72p2jy6mCnoWcVCJwDQ==" length="6833559" type="application/octet-stream"/>
+      <description>File governing documents (LPA, PPM, consents) under an investment</description>
+      <enclosure url="https://github.com/khirsh/ensemble-investor-releases/releases/download/v0.35/EnsembleInvestor-0.35.dmg" sparkle:edSignature="C/Lpj0wXEU2jlkEtUttpwlBYJswQoks3aTrzKiZGCVlFOWw/7GQb2/zuHRfAlQ1gMrDvLfIhCRl5yzNPiwwNCA==" length="6853220" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
