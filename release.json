@@ -1,9 +1,9 @@
 {
-  "commit": "c99d788",
-  "latestBuild": 85,
-  "latestVersion": "0.35",
+  "commit": "0e3e542",
+  "latestBuild": 86,
+  "latestVersion": "0.35.1",
   "minimumBuild": 0,
-  "notes": "File governing documents (LPA, PPM, consents) under an investment",
-  "publishedAt": "2026-12-14T20:44:29-05:00",
+  "notes": "The \u22ef actions menu and the manager arrow now sit right beside their names",
+  "publishedAt": "2026-12-14T23:25:55-05:00",
   "schemaVersion": 1
 }

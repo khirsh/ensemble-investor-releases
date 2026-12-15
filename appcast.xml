@@ -3,13 +3,13 @@
   <channel>
     <title>Ensemble Investor</title>
     <item>
-      <title>0.35</title>
-      <pubDate>Mon, 14 Dec 2026 20:44:29 -0500</pubDate>
-      <sparkle:version>85</sparkle:version>
-      <sparkle:shortVersionString>0.35</sparkle:shortVersionString>
+      <title>0.35.1</title>
+      <pubDate>Mon, 14 Dec 2026 23:25:55 -0500</pubDate>
+      <sparkle:version>86</sparkle:version>
+      <sparkle:shortVersionString>0.35.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-      <description>File governing documents (LPA, PPM, consents) under an investment</description>
-      <enclosure url="https://github.com/khirsh/ensemble-investor-releases/releases/download/v0.35/EnsembleInvestor-0.35.dmg" sparkle:edSignature="C/Lpj0wXEU2jlkEtUttpwlBYJswQoks3aTrzKiZGCVlFOWw/7GQb2/zuHRfAlQ1gMrDvLfIhCRl5yzNPiwwNCA==" length="6853220" type="application/octet-stream"/>
+      <description>The ⋯ actions menu and the manager arrow now sit right beside their names</description>
+      <enclosure url="https://github.com/khirsh/ensemble-investor-releases/releases/download/v0.35.1/EnsembleInvestor-0.35.1.dmg" sparkle:edSignature="o32fBNmMFhoz44segwMagyP85+g75EHgu1K5jX/kabOUVx7tKR4zSn5KzfgWex+0ozLNyCR3BGPu02pUP5nqCw==" length="6871443" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
