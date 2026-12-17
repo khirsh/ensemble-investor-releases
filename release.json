@@ -1,9 +1,9 @@
 {
-  "commit": "145c9a0",
-  "latestBuild": 87,
-  "latestVersion": "0.35.2",
+  "commit": "12bcc12",
+  "latestBuild": 88,
+  "latestVersion": "0.35.3",
   "minimumBuild": 0,
-  "notes": "Report Issue is now in the sidebar, under Settings.",
-  "publishedAt": "2026-12-15T14:35:51-05:00",
+  "notes": "Add an optional note to dated capital-account transactions",
+  "publishedAt": "2026-12-17T15:44:56-05:00",
   "schemaVersion": 1
 }

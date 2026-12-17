@@ -3,13 +3,13 @@
   <channel>
     <title>Ensemble Investor</title>
     <item>
-      <title>0.35.2</title>
-      <pubDate>Tue, 15 Dec 2026 14:35:51 -0500</pubDate>
-      <sparkle:version>87</sparkle:version>
-      <sparkle:shortVersionString>0.35.2</sparkle:shortVersionString>
+      <title>0.35.3</title>
+      <pubDate>Thu, 17 Dec 2026 15:44:56 -0500</pubDate>
+      <sparkle:version>88</sparkle:version>
+      <sparkle:shortVersionString>0.35.3</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-      <description>Report Issue is now in the sidebar, under Settings.</description>
-      <enclosure url="https://github.com/khirsh/ensemble-investor-releases/releases/download/v0.35.2/EnsembleInvestor-0.35.2.dmg" sparkle:edSignature="jBU20jlgXUMVDb9jxa+7hUH+8tx9gxiIu0srPoVsocPrlpVj4gLY44gUmIyNwtkMkMwRtaLzoFyMIkEszwCrAg==" length="6877249" type="application/octet-stream"/>
+      <description>Add an optional note to dated capital-account transactions</description>
+      <enclosure url="https://github.com/khirsh/ensemble-investor-releases/releases/download/v0.35.3/EnsembleInvestor-0.35.3.dmg" sparkle:edSignature="TsK7NMQlH7/SX2/CJGGgAhYW3i0cPWP9arofxmhx2LmDnORD42oyX3bzq7wL4BSKwnAWCGbmVB7oZya/6YZhBA==" length="6880837" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
